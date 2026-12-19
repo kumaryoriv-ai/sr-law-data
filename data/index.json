@@ -1,0 +1,2123 @@
+{
+ "generated_at": "2026-12-19T09:12:33+00:00",
+ "source": "e-Gov法令検索（デジタル庁） https://laws.e-gov.go.jp/",
+ "subjects": [
+  {
+   "id": "rouki",
+   "name": "労働基準法・労働安全衛生法",
+   "laws": [
+    {
+     "law_id": "322AC0000000049",
+     "title": "労働基準法",
+     "abbrev": "労基法",
+     "law_num": "昭和二十二年法律第四十九号",
+     "enforcement_date": "2026-07-17",
+     "article_count": 124,
+     "revisions": [
+      {
+       "revision_id": "322AC0000000049_20281223_508AC0000000046",
+       "status": "UnEnforced",
+       "enforcement_date": "2028-12-23",
+       "promulgate_date": "2026-06-24",
+       "amendment_title": "民法等の一部を改正する法律の施行に伴う関係法律の整備等に関する法律",
+       "amendment_num": "令和八年法律第四十六号"
+      },
+      {
+       "revision_id": "322AC0000000049_20270401_508AC0000000060",
+       "status": "UnEnforced",
+       "enforcement_date": "2027-04-01",
+       "promulgate_date": "2026-07-17",
+       "amendment_title": "労働者災害補償保険法等の一部を改正する法律",
+       "amendment_num": "令和八年法律第六十号"
+      },
+      {
+       "revision_id": "322AC0000000049_20260717_508AC0000000060",
+       "status": "CurrentEnforced",
+       "enforcement_date": "2026-07-17",
+       "promulgate_date": "2026-07-17",
+       "amendment_title": "労働者災害補償保険法等の一部を改正する法律",
+       "amendment_num": "令和八年法律第六十号"
+      },
+      {
+       "revision_id": "322AC0000000049_20260624_508AC0000000046",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2026-06-24",
+       "promulgate_date": "2026-06-24",
+       "amendment_title": "民法等の一部を改正する法律の施行に伴う関係法律の整備等に関する法律",
+       "amendment_num": "令和八年法律第四十六号"
+      },
+      {
+       "revision_id": "322AC0000000049_20250601_504AC0000000068",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2025-06-01",
+       "promulgate_date": "2022-06-17",
+       "amendment_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律　抄",
+       "amendment_num": "令和四年法律第六十八号"
+      },
+      {
+       "revision_id": "322AC0000000049_20250401_506AC0000000042",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2025-04-01",
+       "promulgate_date": "2024-05-31",
+       "amendment_title": "育児休業、介護休業等育児又は家族介護を行う労働者の福祉に関する法律及び次世代育成支援対策推進法の一部を改正する法律",
+       "amendment_num": "令和六年法律第四十二号"
+      },
+      {
+       "revision_id": "322AC0000000049_20240531_506AC0000000042",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2024-05-31",
+       "promulgate_date": "2024-05-31",
+       "amendment_title": "育児休業、介護休業等育児又は家族介護を行う労働者の福祉に関する法律及び次世代育成支援対策推進法の一部を改正する法律",
+       "amendment_num": "令和六年法律第四十二号"
+      },
+      {
+       "revision_id": "322AC0000000049_20230401_430AC0000000071",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2023-04-01",
+       "promulgate_date": "2018-07-06",
+       "amendment_title": "働き方改革を推進するための関係法律の整備に関する法律",
+       "amendment_num": "平成三十年法律第七十一号"
+      }
+     ],
+     "changed_articles": 1
+    },
+    {
+     "law_id": "347AC0000000057",
+     "title": "労働安全衛生法",
+     "abbrev": "労安衛法,保安四法,安衛法",
+     "law_num": "昭和四十七年法律第五十七号",
+     "enforcement_date": "2026-10-01",
+     "article_count": 211,
+     "revisions": [
+      {
+       "revision_id": "347AC0000000057_20300401_507AC0000000033",
+       "status": "UnEnforced",
+       "enforcement_date": "2030-04-01",
+       "promulgate_date": "2025-05-14",
+       "amendment_title": "労働安全衛生法及び作業環境測定法の一部を改正する法律",
+       "amendment_num": "令和七年法律第三十三号"
+      },
+      {
+       "revision_id": "347AC0000000057_20280401_507AC0000000033",
+       "status": "UnEnforced",
+       "enforcement_date": "2028-04-01",
+       "promulgate_date": "2025-05-14",
+       "amendment_title": "労働安全衛生法及び作業環境測定法の一部を改正する法律",
+       "amendment_num": "令和七年法律第三十三号"
+      },
+      {
+       "revision_id": "347AC0000000057_20270401_507AC0000000033",
+       "status": "UnEnforced",
+       "enforcement_date": "2027-04-01",
+       "promulgate_date": "2025-05-14",
+       "amendment_title": "労働安全衛生法及び作業環境測定法の一部を改正する法律",
+       "amendment_num": "令和七年法律第三十三号"
+      },
+      {
+       "revision_id": "347AC0000000057_20270101_507AC0000000033",
+       "status": "UnEnforced",
+       "enforcement_date": "2027-01-01",
+       "promulgate_date": "2025-05-14",
+       "amendment_title": "労働安全衛生法及び作業環境測定法の一部を改正する法律",
+       "amendment_num": "令和七年法律第三十三号"
+      },
+      {
+       "revision_id": "347AC0000000057_20261001_507AC0000000033",
+       "status": "CurrentEnforced",
+       "enforcement_date": "2026-10-01",
+       "promulgate_date": "2025-05-14",
+       "amendment_title": "労働安全衛生法及び作業環境測定法の一部を改正する法律",
+       "amendment_num": "令和七年法律第三十三号"
+      },
+      {
+       "revision_id": "347AC0000000057_20260401_507AC0000000033",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2026-04-01",
+       "promulgate_date": "2025-05-14",
+       "amendment_title": "労働安全衛生法及び作業環境測定法の一部を改正する法律",
+       "amendment_num": "令和七年法律第三十三号"
+      },
+      {
+       "revision_id": "347AC0000000057_20260101_507AC0000000033",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2026-01-01",
+       "promulgate_date": "2025-05-14",
+       "amendment_title": "労働安全衛生法及び作業環境測定法の一部を改正する法律",
+       "amendment_num": "令和七年法律第三十三号"
+      },
+      {
+       "revision_id": "347AC0000000057_20250601_504AC0000000068",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2025-06-01",
+       "promulgate_date": "2022-06-17",
+       "amendment_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
+       "amendment_num": "令和四年法律第六十八号"
+      }
+     ],
+     "changed_articles": 6
+    }
+   ]
+  },
+  {
+   "id": "rousai",
+   "name": "労災保険法",
+   "laws": [
+    {
+     "law_id": "322AC0000000050",
+     "title": "労働者災害補償保険法",
+     "abbrev": "労災法,労災保険法",
+     "law_num": "昭和二十二年法律第五十号",
+     "enforcement_date": "2026-07-17",
+     "article_count": 98,
+     "revisions": [
+      {
+       "revision_id": "322AC0000000050_20310401_508AC0000000060",
+       "status": "UnEnforced",
+       "enforcement_date": "2031-04-01",
+       "promulgate_date": "2026-07-17",
+       "amendment_title": "労働者災害補償保険法等の一部を改正する法律",
+       "amendment_num": "令和八年法律第六十号"
+      },
+      {
+       "revision_id": "322AC0000000050_20270401_508AC0000000060",
+       "status": "UnEnforced",
+       "enforcement_date": "2027-04-01",
+       "promulgate_date": "2026-07-17",
+       "amendment_title": "労働者災害補償保険法等の一部を改正する法律",
+       "amendment_num": "令和八年法律第六十号"
+      },
+      {
+       "revision_id": "322AC0000000050_20260717_508AC0000000060",
+       "status": "CurrentEnforced",
+       "enforcement_date": "2026-07-17",
+       "promulgate_date": "2026-07-17",
+       "amendment_title": "労働者災害補償保険法等の一部を改正する法律",
+       "amendment_num": "令和八年法律第六十号"
+      },
+      {
+       "revision_id": "322AC0000000050_20260513_507AC0000000032",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2026-05-13",
+       "promulgate_date": "2025-05-14",
+       "amendment_title": "船員法等の一部を改正する法律",
+       "amendment_num": "令和七年法律第三十二号"
+      },
+      {
+       "revision_id": "322AC0000000050_20250601_504AC0000000068",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2025-06-01",
+       "promulgate_date": "2022-06-17",
+       "amendment_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
+       "amendment_num": "令和四年法律第六十八号"
+      },
+      {
+       "revision_id": "322AC0000000050_20220617_504AC0000000068",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2022-06-17",
+       "promulgate_date": "2022-06-17",
+       "amendment_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
+       "amendment_num": "令和四年法律第六十八号"
+      },
+      {
+       "revision_id": "322AC0000000050_20220401_502AC0000000040",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2022-04-01",
+       "promulgate_date": "2020-06-05",
+       "amendment_title": "年金制度の機能強化のための国民年金法等の一部を改正する法律",
+       "amendment_num": "令和二年法律第四十号"
+      },
+      {
+       "revision_id": "322AC0000000050_20200901_502AC0000000014",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2020-09-01",
+       "promulgate_date": "2020-03-31",
+       "amendment_title": "雇用保険法等の一部を改正する法律",
+       "amendment_num": "令和二年法律第十四号"
+      }
+     ],
+     "changed_articles": 12
+    }
+   ]
+  },
+  {
+   "id": "koyou",
+   "name": "雇用保険法",
+   "laws": [
+    {
+     "law_id": "349AC0000000116",
+     "title": "雇用保険法",
+     "abbrev": "",
+     "law_num": "昭和四十九年法律第百十六号",
+     "enforcement_date": "2026-05-13",
+     "article_count": 120,
+     "revisions": [
+      {
+       "revision_id": "349AC0000000116_20281001_506AC0000000026",
+       "status": "UnEnforced",
+       "enforcement_date": "2028-10-01",
+       "promulgate_date": "2024-05-17",
+       "amendment_title": "雇用保険法等の一部を改正する法律",
+       "amendment_num": "令和六年法律第二十六号"
+      },
+      {
+       "revision_id": "349AC0000000116_20260513_507AC0000000032",
+       "status": "CurrentEnforced",
+       "enforcement_date": "2026-05-13",
+       "promulgate_date": "2025-05-14",
+       "amendment_title": "船員法等の一部を改正する法律",
+       "amendment_num": "令和七年法律第三十二号"
+      },
+      {
+       "revision_id": "349AC0000000116_20251001_506AC0000000026",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2025-10-01",
+       "promulgate_date": "2024-05-17",
+       "amendment_title": "雇用保険法等の一部を改正する法律",
+       "amendment_num": "令和六年法律第二十六号"
+      },
+      {
+       "revision_id": "349AC0000000116_20250601_504AC0000000068",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2025-06-01",
+       "promulgate_date": "2022-06-17",
+       "amendment_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律　抄",
+       "amendment_num": "令和四年法律第六十八号"
+      },
+      {
+       "revision_id": "349AC0000000116_20250514_507AC0000000032",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2025-05-14",
+       "promulgate_date": "2025-05-14",
+       "amendment_title": "船員法等の一部を改正する法律",
+       "amendment_num": "令和七年法律第三十二号"
+      },
+      {
+       "revision_id": "349AC0000000116_20250401_506AC0000000047",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2025-04-01",
+       "promulgate_date": "2024-06-12",
+       "amendment_title": "子ども・子育て支援法等の一部を改正する法律",
+       "amendment_num": "令和六年法律第四十七号"
+      },
+      {
+       "revision_id": "349AC0000000116_20250401_506AC0000000026",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2025-04-01",
+       "promulgate_date": "2024-05-17",
+       "amendment_title": "雇用保険法等の一部を改正する法律",
+       "amendment_num": "令和六年法律第二十六号"
+      },
+      {
+       "revision_id": "349AC0000000116_20250401_502AC0000000014",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2025-04-01",
+       "promulgate_date": "2020-03-31",
+       "amendment_title": "雇用保険法等の一部を改正する法律",
+       "amendment_num": "令和二年法律第十四号"
+      }
+     ],
+     "changed_articles": 16
+    }
+   ]
+  },
+  {
+   "id": "choushu",
+   "name": "徴収法",
+   "laws": [
+    {
+     "law_id": "344AC0000000084",
+     "title": "労働保険の保険料の徴収等に関する法律",
+     "abbrev": "労働保険徴収法",
+     "law_num": "昭和四十四年法律第八十四号",
+     "enforcement_date": "2025-10-01",
+     "article_count": 54,
+     "revisions": [
+      {
+       "revision_id": "344AC0000000084_20270401_508AC0000000060",
+       "status": "UnEnforced",
+       "enforcement_date": "2027-04-01",
+       "promulgate_date": "2026-07-17",
+       "amendment_title": "労働者災害補償保険法等の一部を改正する法律",
+       "amendment_num": "令和八年法律第六十号"
+      },
+      {
+       "revision_id": "344AC0000000084_20251001_506AC0000000026",
+       "status": "CurrentEnforced",
+       "enforcement_date": "2025-10-01",
+       "promulgate_date": "2024-05-17",
+       "amendment_title": "雇用保険法等の一部を改正する法律",
+       "amendment_num": "令和六年法律第二十六号"
+      },
+      {
+       "revision_id": "344AC0000000084_20250601_504AC0000000068",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2025-06-01",
+       "promulgate_date": "2022-06-17",
+       "amendment_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
+       "amendment_num": "令和四年法律第六十八号"
+      },
+      {
+       "revision_id": "344AC0000000084_20250401_506AC0000000047",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2025-04-01",
+       "promulgate_date": "2024-06-12",
+       "amendment_title": "子ども・子育て支援法等の一部を改正する法律",
+       "amendment_num": "令和六年法律第四十七号"
+      },
+      {
+       "revision_id": "344AC0000000084_20250401_506AC0000000026",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2025-04-01",
+       "promulgate_date": "2024-05-17",
+       "amendment_title": "雇用保険法等の一部を改正する法律",
+       "amendment_num": "令和六年法律第二十六号"
+      },
+      {
+       "revision_id": "344AC0000000084_20241001_506AC0000000047",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2024-10-01",
+       "promulgate_date": "2024-06-12",
+       "amendment_title": "子ども・子育て支援法等の一部を改正する法律",
+       "amendment_num": "令和六年法律第四十七号"
+      },
+      {
+       "revision_id": "344AC0000000084_20240612_506AC0000000047",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2024-06-12",
+       "promulgate_date": "2024-06-12",
+       "amendment_title": "子ども・子育て支援法等の一部を改正する法律",
+       "amendment_num": "令和六年法律第四十七号"
+      },
+      {
+       "revision_id": "344AC0000000084_20240517_506AC0000000026",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2024-05-17",
+       "promulgate_date": "2024-05-17",
+       "amendment_title": "雇用保険法等の一部を改正する法律",
+       "amendment_num": "令和六年法律第二十六号"
+      }
+     ],
+     "changed_articles": 4
+    }
+   ]
+  },
+  {
+   "id": "rouippan",
+   "name": "労務管理その他の労働に関する一般常識",
+   "laws": [
+    {
+     "law_id": "419AC0000000128",
+     "title": "労働契約法",
+     "abbrev": "労契法",
+     "law_num": "平成十九年法律第百二十八号",
+     "enforcement_date": "2020-04-01",
+     "article_count": 21,
+     "revisions": [
+      {
+       "revision_id": "419AC0000000128_20200401_430AC0000000071",
+       "status": "CurrentEnforced",
+       "enforcement_date": "2020-04-01",
+       "promulgate_date": "2018-07-06",
+       "amendment_title": "働き方改革を推進するための関係法律の整備に関する法律",
+       "amendment_num": "平成三十年法律第七十一号"
+      },
+      {
+       "revision_id": "419AC0000000128_20190401_430AC0000000071",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2019-04-01",
+       "promulgate_date": "2018-07-06",
+       "amendment_title": "働き方改革を推進するための関係法律の整備に関する法律",
+       "amendment_num": "平成三十年法律第七十一号"
+      },
+      {
+       "revision_id": "419AC0000000128_20180706_430AC0000000071",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2018-07-06",
+       "promulgate_date": "2018-07-06",
+       "amendment_title": "働き方改革を推進するための関係法律の整備に関する法律",
+       "amendment_num": "平成三十年法律第七十一号"
+      },
+      {
+       "revision_id": "419AC0000000128_20130401_424AC0000000056",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2013-04-01",
+       "promulgate_date": "2012-08-10",
+       "amendment_title": "",
+       "amendment_num": "平成二十四年法律第五十六号"
+      }
+     ],
+     "changed_articles": 3
+    },
+    {
+     "law_id": "324AC0000000174",
+     "title": "労働組合法",
+     "abbrev": "労組法,労働三法",
+     "law_num": "昭和二十四年法律第百七十四号",
+     "enforcement_date": "2026-06-24",
+     "article_count": 91,
+     "revisions": [
+      {
+       "revision_id": "324AC0000000174_20281223_508AC0000000046",
+       "status": "UnEnforced",
+       "enforcement_date": "2028-12-23",
+       "promulgate_date": "2026-06-24",
+       "amendment_title": "民法等の一部を改正する法律の施行に伴う関係法律の整備等に関する法律",
+       "amendment_num": "令和八年法律第四十六号"
+      },
+      {
+       "revision_id": "324AC0000000174_20280613_505AC0000000053",
+       "status": "UnEnforced",
+       "enforcement_date": "2028-06-13",
+       "promulgate_date": "2023-06-14",
+       "amendment_title": "民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律",
+       "amendment_num": "令和五年法律第五十三号"
+      },
+      {
+       "revision_id": "324AC0000000174_20260624_508AC0000000046",
+       "status": "CurrentEnforced",
+       "enforcement_date": "2026-06-24",
+       "promulgate_date": "2026-06-24",
+       "amendment_title": "民法等の一部を改正する法律の施行に伴う関係法律の整備等に関する法律",
+       "amendment_num": "令和八年法律第四十六号"
+      },
+      {
+       "revision_id": "324AC0000000174_20251001_505AC0000000053",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2025-10-01",
+       "promulgate_date": "2023-06-14",
+       "amendment_title": "民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律",
+       "amendment_num": "令和五年法律第五十三号"
+      },
+      {
+       "revision_id": "324AC0000000174_20250601_504AC0000000068",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2025-06-01",
+       "promulgate_date": "2022-06-17",
+       "amendment_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
+       "amendment_num": "令和四年法律第六十八号"
+      },
+      {
+       "revision_id": "324AC0000000174_20230614_505AC0000000053",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2023-06-14",
+       "promulgate_date": "2023-06-14",
+       "amendment_title": "民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律",
+       "amendment_num": "令和五年法律第五十三号"
+      },
+      {
+       "revision_id": "324AC0000000174_20220617_504AC0000000068",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2022-06-17",
+       "promulgate_date": "2022-06-17",
+       "amendment_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
+       "amendment_num": "令和四年法律第六十八号"
+      },
+      {
+       "revision_id": "324AC0000000174_20160401_426AC0000000069",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2016-04-01",
+       "promulgate_date": "2014-06-13",
+       "amendment_title": "行政不服審査法の施行に伴う関係法律の整備等に関する法律",
+       "amendment_num": "平成二十六年法律第六十九号"
+      }
+     ],
+     "changed_articles": 0
+    },
+    {
+     "law_id": "334AC0000000137",
+     "title": "最低賃金法",
+     "abbrev": "最賃法",
+     "law_num": "昭和三十四年法律第百三十七号",
+     "enforcement_date": "2025-06-01",
+     "article_count": 42,
+     "revisions": [
+      {
+       "revision_id": "334AC0000000137_20250601_504AC0000000068",
+       "status": "CurrentEnforced",
+       "enforcement_date": "2025-06-01",
+       "promulgate_date": "2022-06-17",
+       "amendment_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
+       "amendment_num": "令和四年法律第六十八号"
+      },
+      {
+       "revision_id": "334AC0000000137_20220617_504AC0000000068",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2022-06-17",
+       "promulgate_date": "2022-06-17",
+       "amendment_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
+       "amendment_num": "令和四年法律第六十八号"
+      },
+      {
+       "revision_id": "334AC0000000137_20121001_424AC0000000027",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2012-10-01",
+       "promulgate_date": "2012-04-06",
+       "amendment_title": "労働者派遣事業の適正な運営の確保及び派遣労働者の就業条件の整備等に関する法律等の一部を改正する法律",
+       "amendment_num": "平成二十四年法律第二十七号"
+      }
+     ],
+     "changed_articles": 1
+    },
+    {
+     "law_id": "347AC0000000113",
+     "title": "雇用の分野における男女の均等な機会及び待遇の確保等に関する法律",
+     "abbrev": "男女雇用機会均等法",
+     "law_num": "昭和四十七年法律第百十三号",
+     "enforcement_date": "2026-10-01",
+     "article_count": 39,
+     "revisions": [
+      {
+       "revision_id": "347AC0000000113_20261001_507AC0000000063",
+       "status": "CurrentEnforced",
+       "enforcement_date": "2026-10-01",
+       "promulgate_date": "2025-06-11",
+       "amendment_title": "労働施策の総合的な推進並びに労働者の雇用の安定及び職業生活の充実等に関する法律等の一部を改正する法律",
+       "amendment_num": "令和七年法律第六十三号"
+      },
+      {
+       "revision_id": "347AC0000000113_20250611_507AC0000000063",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2025-06-11",
+       "promulgate_date": "2025-06-11",
+       "amendment_title": "労働施策の総合的な推進並びに労働者の雇用の安定及び職業生活の充実等に関する法律等の一部を改正する法律",
+       "amendment_num": "令和七年法律第六十三号"
+      },
+      {
+       "revision_id": "347AC0000000113_20250601_504AC0000000068",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2025-06-01",
+       "promulgate_date": "2022-06-17",
+       "amendment_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
+       "amendment_num": "令和四年法律第六十八号"
+      },
+      {
+       "revision_id": "347AC0000000113_20220617_504AC0000000068",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2022-06-17",
+       "promulgate_date": "2022-06-17",
+       "amendment_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
+       "amendment_num": "令和四年法律第六十八号"
+      },
+      {
+       "revision_id": "347AC0000000113_20200601_501AC0000000024",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2020-06-01",
+       "promulgate_date": "2019-06-05",
+       "amendment_title": "女性の職業生活における活躍の推進に関する法律等の一部を改正する法律",
+       "amendment_num": "令和元年法律第二十四号"
+      },
+      {
+       "revision_id": "347AC0000000113_20200401_429AC0000000045",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2020-04-01",
+       "promulgate_date": "2017-06-02",
+       "amendment_title": "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律",
+       "amendment_num": "平成二十九年法律第四十五号"
+      },
+      {
+       "revision_id": "347AC0000000113_20190605_501AC0000000024",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2019-06-05",
+       "promulgate_date": "2019-06-05",
+       "amendment_title": "女性の職業生活における活躍の推進に関する法律等の一部を改正する法律",
+       "amendment_num": "令和元年法律第二十四号"
+      },
+      {
+       "revision_id": "347AC0000000113_20170602_429AC0000000045",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2017-06-02",
+       "promulgate_date": "2017-06-02",
+       "amendment_title": "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律",
+       "amendment_num": "平成二十九年法律第四十五号"
+      }
+     ],
+     "changed_articles": 33
+    },
+    {
+     "law_id": "403AC0000000076",
+     "title": "育児休業、介護休業等育児又は家族介護を行う労働者の福祉に関する法律",
+     "abbrev": "育児・介護休業法,育児介護休業法",
+     "law_num": "平成三年法律第七十六号",
+     "enforcement_date": "2026-10-01",
+     "article_count": 79,
+     "revisions": [
+      {
+       "revision_id": "403AC0000000076_20261001_507AC0000000063",
+       "status": "CurrentEnforced",
+       "enforcement_date": "2026-10-01",
+       "promulgate_date": "2025-06-11",
+       "amendment_title": "労働施策の総合的な推進並びに労働者の雇用の安定及び職業生活の充実等に関する法律等の一部を改正する法律",
+       "amendment_num": "令和七年法律第六十三号"
+      },
+      {
+       "revision_id": "403AC0000000076_20251001_506AC0000000042",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2025-10-01",
+       "promulgate_date": "2024-05-31",
+       "amendment_title": "育児休業、介護休業等育児又は家族介護を行う労働者の福祉に関する法律及び次世代育成支援対策推進法の一部を改正する法律",
+       "amendment_num": "令和六年法律第四十二号"
+      },
+      {
+       "revision_id": "403AC0000000076_20250601_504AC0000000068",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2025-06-01",
+       "promulgate_date": "2022-06-17",
+       "amendment_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律　抄",
+       "amendment_num": "令和四年法律第六十八号"
+      },
+      {
+       "revision_id": "403AC0000000076_20250401_506AC0000000042",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2025-04-01",
+       "promulgate_date": "2024-05-31",
+       "amendment_title": "育児休業、介護休業等育児又は家族介護を行う労働者の福祉に関する法律及び次世代育成支援対策推進法の一部を改正する法律",
+       "amendment_num": "令和六年法律第四十二号"
+      },
+      {
+       "revision_id": "403AC0000000076_20240531_506AC0000000042",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2024-05-31",
+       "promulgate_date": "2024-05-31",
+       "amendment_title": "育児休業、介護休業等育児又は家族介護を行う労働者の福祉に関する法律及び次世代育成支援対策推進法の一部を改正する法律",
+       "amendment_num": "令和六年法律第四十二号"
+      },
+      {
+       "revision_id": "403AC0000000076_20230401_503AC0000000063",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2023-04-01",
+       "promulgate_date": "2021-06-11",
+       "amendment_title": "地方公務員法の一部を改正する法律",
+       "amendment_num": "令和三年法律第六十三号"
+      },
+      {
+       "revision_id": "403AC0000000076_20230401_503AC0000000061",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2023-04-01",
+       "promulgate_date": "2021-06-11",
+       "amendment_title": "国家公務員法等の一部を改正する法律",
+       "amendment_num": "令和三年法律第六十一号"
+      },
+      {
+       "revision_id": "403AC0000000076_20230401_503AC0000000058",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2023-04-01",
+       "promulgate_date": "2021-06-09",
+       "amendment_title": "育児休業、介護休業等育児又は家族介護を行う労働者の福祉に関する法律及び雇用保険法の一部を改正する法律",
+       "amendment_num": "令和三年法律第五十八号"
+      }
+     ],
+     "changed_articles": 2
+    },
+    {
+     "law_id": "360AC0000000088",
+     "title": "労働者派遣事業の適正な運営の確保及び派遣労働者の保護等に関する法律",
+     "abbrev": "労働者派遣法,人材派遣法",
+     "law_num": "昭和六十年法律第八十八号",
+     "enforcement_date": "2026-12-18",
+     "article_count": 94,
+     "revisions": [
+      {
+       "revision_id": "360AC0000000088_20280617_508AC0000000098",
+       "status": "UnEnforced",
+       "enforcement_date": "2028-06-17",
+       "promulgate_date": "2026-12-18",
+       "amendment_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+       "amendment_num": "令和八年法律第九十八号"
+      },
+      {
+       "revision_id": "360AC0000000088_20270401_507AC0000000033",
+       "status": "UnEnforced",
+       "enforcement_date": "2027-04-01",
+       "promulgate_date": "2025-05-14",
+       "amendment_title": "労働安全衛生法及び作業環境測定法の一部を改正する法律",
+       "amendment_num": "令和七年法律第三十三号"
+      },
+      {
+       "revision_id": "360AC0000000088_20270101_507AC0000000033",
+       "status": "UnEnforced",
+       "enforcement_date": "2027-01-01",
+       "promulgate_date": "2025-05-14",
+       "amendment_title": "労働安全衛生法及び作業環境測定法の一部を改正する法律",
+       "amendment_num": "令和七年法律第三十三号"
+      },
+      {
+       "revision_id": "360AC0000000088_20261218_508AC0000000098",
+       "status": "CurrentEnforced",
+       "enforcement_date": "2026-12-18",
+       "promulgate_date": "2026-12-18",
+       "amendment_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+       "amendment_num": "令和八年法律第九十八号"
+      },
+      {
+       "revision_id": "360AC0000000088_20261001_507AC0000000063",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2026-10-01",
+       "promulgate_date": "2025-06-11",
+       "amendment_title": "労働施策の総合的な推進並びに労働者の雇用の安定及び職業生活の充実等に関する法律等の一部を改正する法律",
+       "amendment_num": "令和七年法律第六十三号"
+      },
+      {
+       "revision_id": "360AC0000000088_20261001_507AC0000000033",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2026-10-01",
+       "promulgate_date": "2025-05-14",
+       "amendment_title": "労働安全衛生法及び作業環境測定法の一部を改正する法律",
+       "amendment_num": "令和七年法律第三十三号"
+      },
+      {
+       "revision_id": "360AC0000000088_20260401_507AC0000000063",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2026-04-01",
+       "promulgate_date": "2025-06-11",
+       "amendment_title": "労働施策の総合的な推進並びに労働者の雇用の安定及び職業生活の充実等に関する法律等の一部を改正する法律",
+       "amendment_num": "令和七年法律第六十三号"
+      },
+      {
+       "revision_id": "360AC0000000088_20260401_507AC0000000033",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2026-04-01",
+       "promulgate_date": "2025-05-14",
+       "amendment_title": "労働安全衛生法及び作業環境測定法の一部を改正する法律",
+       "amendment_num": "令和七年法律第三十三号"
+      }
+     ],
+     "changed_articles": 1
+    },
+    {
+     "law_id": "322AC0000000141",
+     "title": "職業安定法",
+     "abbrev": "職安法",
+     "law_num": "昭和二十二年法律第百四十一号",
+     "enforcement_date": "2026-12-18",
+     "article_count": 118,
+     "revisions": [
+      {
+       "revision_id": "322AC0000000141_20280617_508AC0000000098",
+       "status": "UnEnforced",
+       "enforcement_date": "2028-06-17",
+       "promulgate_date": "2026-12-18",
+       "amendment_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+       "amendment_num": "令和八年法律第九十八号"
+      },
+      {
+       "revision_id": "322AC0000000141_20261218_508AC0000000098",
+       "status": "CurrentEnforced",
+       "enforcement_date": "2026-12-18",
+       "promulgate_date": "2026-12-18",
+       "amendment_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+       "amendment_num": "令和八年法律第九十八号"
+      },
+      {
+       "revision_id": "322AC0000000141_20260401_506AC0000000050",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2026-04-01",
+       "promulgate_date": "2024-06-14",
+       "amendment_title": "学校教育法の一部を改正する法律",
+       "amendment_num": "令和六年法律第五十号"
+      },
+      {
+       "revision_id": "322AC0000000141_20250601_504AC0000000068",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2025-06-01",
+       "promulgate_date": "2022-06-17",
+       "amendment_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
+       "amendment_num": "令和四年法律第六十八号"
+      },
+      {
+       "revision_id": "322AC0000000141_20221001_504AC0000000012",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2022-10-01",
+       "promulgate_date": "2022-03-31",
+       "amendment_title": "雇用保険法等の一部を改正する法律",
+       "amendment_num": "令和四年法律第十二号"
+      },
+      {
+       "revision_id": "322AC0000000141_20220617_504AC0000000068",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2022-06-17",
+       "promulgate_date": "2022-06-17",
+       "amendment_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
+       "amendment_num": "令和四年法律第六十八号"
+      },
+      {
+       "revision_id": "322AC0000000141_20220401_504AC0000000012",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2022-04-01",
+       "promulgate_date": "2022-03-31",
+       "amendment_title": "雇用保険法等の一部を改正する法律",
+       "amendment_num": "令和四年法律第十二号"
+      },
+      {
+       "revision_id": "322AC0000000141_20220331_504AC0000000012",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2022-03-31",
+       "promulgate_date": "2022-03-31",
+       "amendment_title": "雇用保険法等の一部を改正する法律",
+       "amendment_num": "令和四年法律第十二号"
+      }
+     ],
+     "changed_articles": 1
+    },
+    {
+     "law_id": "341AC0000000132",
+     "title": "労働施策の総合的な推進並びに労働者の雇用の安定及び職業生活の充実等に関する法律",
+     "abbrev": "雇対法,労働施策総合推進法",
+     "law_num": "昭和四十一年法律第百三十二号",
+     "enforcement_date": "2026-10-01",
+     "article_count": 55,
+     "revisions": [
+      {
+       "revision_id": "341AC0000000132_20261001_507AC0000000063",
+       "status": "CurrentEnforced",
+       "enforcement_date": "2026-10-01",
+       "promulgate_date": "2025-06-11",
+       "amendment_title": "労働施策の総合的な推進並びに労働者の雇用の安定及び職業生活の充実等に関する法律等の一部を改正する法律",
+       "amendment_num": "令和七年法律第六十三号"
+      },
+      {
+       "revision_id": "341AC0000000132_20260401_507AC0000000063",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2026-04-01",
+       "promulgate_date": "2025-06-11",
+       "amendment_title": "労働施策の総合的な推進並びに労働者の雇用の安定及び職業生活の充実等に関する法律等の一部を改正する法律",
+       "amendment_num": "令和七年法律第六十三号"
+      },
+      {
+       "revision_id": "341AC0000000132_20250611_507AC0000000063",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2025-06-11",
+       "promulgate_date": "2025-06-11",
+       "amendment_title": "労働施策の総合的な推進並びに労働者の雇用の安定及び職業生活の充実等に関する法律等の一部を改正する法律",
+       "amendment_num": "令和七年法律第六十三号"
+      },
+      {
+       "revision_id": "341AC0000000132_20250601_504AC0000000068",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2025-06-01",
+       "promulgate_date": "2022-06-17",
+       "amendment_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
+       "amendment_num": "令和四年法律第六十八号"
+      },
+      {
+       "revision_id": "341AC0000000132_20240610_505AC0000000056",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2024-06-10",
+       "promulgate_date": "2023-06-16",
+       "amendment_title": "出入国管理及び難民認定法及び日本国との平和条約に基づき日本の国籍を離脱した者等の出入国管理に関する特例法の一部を改正する法律",
+       "amendment_num": "令和五年法律第五十六号"
+      },
+      {
+       "revision_id": "341AC0000000132_20220617_504AC0000000068",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2022-06-17",
+       "promulgate_date": "2022-06-17",
+       "amendment_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
+       "amendment_num": "令和四年法律第六十八号"
+      },
+      {
+       "revision_id": "341AC0000000132_20220401_504AC0000000012",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2022-04-01",
+       "promulgate_date": "2022-03-31",
+       "amendment_title": "雇用保険法等の一部を改正する法律",
+       "amendment_num": "令和四年法律第十二号"
+      },
+      {
+       "revision_id": "341AC0000000132_20220331_504AC0000000012",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2022-03-31",
+       "promulgate_date": "2022-03-31",
+       "amendment_title": "雇用保険法等の一部を改正する法律",
+       "amendment_num": "令和四年法律第十二号"
+      }
+     ],
+     "changed_articles": 29
+    },
+    {
+     "law_id": "405AC0000000076",
+     "title": "短時間労働者及び有期雇用労働者の雇用管理の改善等に関する法律",
+     "abbrev": "パートタイム法,パート労働法",
+     "law_num": "平成五年法律第七十六号",
+     "enforcement_date": "2026-10-01",
+     "article_count": 32,
+     "revisions": [
+      {
+       "revision_id": "405AC0000000076_20261001_507AC0000000063",
+       "status": "CurrentEnforced",
+       "enforcement_date": "2026-10-01",
+       "promulgate_date": "2025-06-11",
+       "amendment_title": "労働施策の総合的な推進並びに労働者の雇用の安定及び職業生活の充実等に関する法律等の一部を改正する法律",
+       "amendment_num": "令和七年法律第六十三号"
+      },
+      {
+       "revision_id": "405AC0000000076_20200601_501AC0000000024",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2020-06-01",
+       "promulgate_date": "2019-06-05",
+       "amendment_title": "女性の職業生活における活躍の推進に関する法律等の一部を改正する法律",
+       "amendment_num": "令和元年法律第二十四号"
+      },
+      {
+       "revision_id": "405AC0000000076_20200401_430AC0000000071",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2020-04-01",
+       "promulgate_date": "2018-07-06",
+       "amendment_title": "働き方改革を推進するための関係法律の整備に関する法律",
+       "amendment_num": "平成三十年法律第七十一号"
+      },
+      {
+       "revision_id": "405AC0000000076_20190401_430AC0000000071",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2019-04-01",
+       "promulgate_date": "2018-07-06",
+       "amendment_title": "働き方改革を推進するための関係法律の整備に関する法律",
+       "amendment_num": "平成三十年法律第七十一号"
+      },
+      {
+       "revision_id": "405AC0000000076_20180706_430AC0000000071",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2018-07-06",
+       "promulgate_date": "2018-07-06",
+       "amendment_title": "働き方改革を推進するための関係法律の整備に関する法律",
+       "amendment_num": "平成三十年法律第七十一号"
+      },
+      {
+       "revision_id": "405AC0000000076_20150401_426AC0000000027",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2015-04-01",
+       "promulgate_date": "2014-04-23",
+       "amendment_title": "",
+       "amendment_num": "平成二十六年法律第二十七号"
+      }
+     ],
+     "changed_articles": 1
+    },
+    {
+     "law_id": "346AC0000000068",
+     "title": "高年齢者等の雇用の安定等に関する法律",
+     "abbrev": "高年齢者雇用安定法",
+     "law_num": "昭和四十六年法律第六十八号",
+     "enforcement_date": "2022-10-01",
+     "article_count": 60,
+     "revisions": [
+      {
+       "revision_id": "346AC0000000068_20221001_504AC0000000012",
+       "status": "CurrentEnforced",
+       "enforcement_date": "2022-10-01",
+       "promulgate_date": "2022-03-31",
+       "amendment_title": "雇用保険法等の一部を改正する法律",
+       "amendment_num": "令和四年法律第十二号"
+      },
+      {
+       "revision_id": "346AC0000000068_20220331_504AC0000000012",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2022-03-31",
+       "promulgate_date": "2022-03-31",
+       "amendment_title": "雇用保険法等の一部を改正する法律",
+       "amendment_num": "令和四年法律第十二号"
+      },
+      {
+       "revision_id": "346AC0000000068_20210401_502AC0000000014",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2021-04-01",
+       "promulgate_date": "2020-03-31",
+       "amendment_title": "雇用保険法等の一部を改正する法律",
+       "amendment_num": "令和二年法律第十四号"
+      },
+      {
+       "revision_id": "346AC0000000068_20200401_430AC0000000071",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2020-04-01",
+       "promulgate_date": "2018-07-06",
+       "amendment_title": "働き方改革を推進するための関係法律の整備に関する法律",
+       "amendment_num": "平成三十年法律第七十一号"
+      },
+      {
+       "revision_id": "346AC0000000068_20190914_501AC0000000037",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2019-09-14",
+       "promulgate_date": "2019-06-14",
+       "amendment_title": "成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律",
+       "amendment_num": "令和元年法律第三十七号"
+      },
+      {
+       "revision_id": "346AC0000000068_20190401_430AC0000000071",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2019-04-01",
+       "promulgate_date": "2018-07-06",
+       "amendment_title": "働き方改革を推進するための関係法律の整備に関する法律",
+       "amendment_num": "平成三十年法律第七十一号"
+      },
+      {
+       "revision_id": "346AC0000000068_20180706_430AC0000000071",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2018-07-06",
+       "promulgate_date": "2018-07-06",
+       "amendment_title": "働き方改革を推進するための関係法律の整備に関する法律",
+       "amendment_num": "平成三十年法律第七十一号"
+      },
+      {
+       "revision_id": "346AC0000000068_20180101_429AC0000000014",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2018-01-01",
+       "promulgate_date": "2017-03-31",
+       "amendment_title": "雇用保険法等の一部を改正する法律",
+       "amendment_num": "平成二十九年法律第十四号"
+      }
+     ],
+     "changed_articles": 1
+    },
+    {
+     "law_id": "335AC0000000123",
+     "title": "障害者の雇用の促進等に関する法律",
+     "abbrev": "障害者雇用促進法",
+     "law_num": "昭和三十五年法律第百二十三号",
+     "enforcement_date": "2026-10-01",
+     "article_count": 117,
+     "revisions": [
+      {
+       "revision_id": "335AC0000000123_20261001_507AC0000000063",
+       "status": "CurrentEnforced",
+       "enforcement_date": "2026-10-01",
+       "promulgate_date": "2025-06-11",
+       "amendment_title": "労働施策の総合的な推進並びに労働者の雇用の安定及び職業生活の充実等に関する法律等の一部を改正する法律",
+       "amendment_num": "令和七年法律第六十三号"
+      },
+      {
+       "revision_id": "335AC0000000123_20251001_504AC0000000104",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2025-10-01",
+       "promulgate_date": "2022-12-16",
+       "amendment_title": "障害者の日常生活及び社会生活を総合的に支援するための法律等の一部を改正する法律",
+       "amendment_num": "令和四年法律第百四号"
+      },
+      {
+       "revision_id": "335AC0000000123_20250601_504AC0000000068",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2025-06-01",
+       "promulgate_date": "2022-06-17",
+       "amendment_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
+       "amendment_num": "令和四年法律第六十八号"
+      },
+      {
+       "revision_id": "335AC0000000123_20250401_505AC0000000021",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2025-04-01",
+       "promulgate_date": "2023-05-08",
+       "amendment_title": "私立学校法の一部を改正する法律",
+       "amendment_num": "令和五年法律第二十一号"
+      },
+      {
+       "revision_id": "335AC0000000123_20240401_504AC0000000104",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2024-04-01",
+       "promulgate_date": "2022-12-16",
+       "amendment_title": "障害者の日常生活及び社会生活を総合的に支援するための法律等の一部を改正する法律",
+       "amendment_num": "令和四年法律第百四号"
+      },
+      {
+       "revision_id": "335AC0000000123_20230401_504AC0000000104",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2023-04-01",
+       "promulgate_date": "2022-12-16",
+       "amendment_title": "障害者の日常生活及び社会生活を総合的に支援するための法律等の一部を改正する法律",
+       "amendment_num": "令和四年法律第百四号"
+      },
+      {
+       "revision_id": "335AC0000000123_20221216_504AC0000000104",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2022-12-16",
+       "promulgate_date": "2022-12-16",
+       "amendment_title": "障害者の日常生活及び社会生活を総合的に支援するための法律等の一部を改正する法律",
+       "amendment_num": "令和四年法律第百四号"
+      },
+      {
+       "revision_id": "335AC0000000123_20220617_504AC0000000068",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2022-06-17",
+       "promulgate_date": "2022-06-17",
+       "amendment_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
+       "amendment_num": "令和四年法律第六十八号"
+      }
+     ],
+     "changed_articles": 2
+    },
+    {
+     "law_id": "413AC0000000112",
+     "title": "個別労働関係紛争の解決の促進に関する法律",
+     "abbrev": "個別労働関係紛争解決促進法",
+     "law_num": "平成十三年法律第百十二号",
+     "enforcement_date": "2025-06-01",
+     "article_count": 22,
+     "revisions": [
+      {
+       "revision_id": "413AC0000000112_20250601_504AC0000000068",
+       "status": "CurrentEnforced",
+       "enforcement_date": "2025-06-01",
+       "promulgate_date": "2022-06-17",
+       "amendment_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
+       "amendment_num": "令和四年法律第六十八号"
+      },
+      {
+       "revision_id": "413AC0000000112_20220617_504AC0000000068",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2022-06-17",
+       "promulgate_date": "2022-06-17",
+       "amendment_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
+       "amendment_num": "令和四年法律第六十八号"
+      },
+      {
+       "revision_id": "413AC0000000112_20200401_429AC0000000045",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2020-04-01",
+       "promulgate_date": "2017-06-02",
+       "amendment_title": "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律",
+       "amendment_num": "平成二十九年法律第四十五号"
+      },
+      {
+       "revision_id": "413AC0000000112_20170602_429AC0000000045",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2017-06-02",
+       "promulgate_date": "2017-06-02",
+       "amendment_title": "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律",
+       "amendment_num": "平成二十九年法律第四十五号"
+      },
+      {
+       "revision_id": "413AC0000000112_20150401_426AC0000000067",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2015-04-01",
+       "promulgate_date": "2014-06-13",
+       "amendment_title": "",
+       "amendment_num": "平成二十六年法律第六十七号"
+      }
+     ],
+     "changed_articles": 1
+    }
+   ]
+  },
+  {
+   "id": "kenpo",
+   "name": "健康保険法",
+   "laws": [
+    {
+     "law_id": "211AC0000000070",
+     "title": "健康保険法",
+     "abbrev": "健保法",
+     "law_num": "大正十一年法律第七十号",
+     "enforcement_date": "2026-10-01",
+     "article_count": 323,
+     "revisions": [
+      {
+       "revision_id": "211AC0000000070_20291001_507AC0000000074",
+       "status": "UnEnforced",
+       "enforcement_date": "2029-10-01",
+       "promulgate_date": "2025-06-20",
+       "amendment_title": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+       "amendment_num": "令和七年法律第七十四号"
+      },
+      {
+       "revision_id": "211AC0000000070_20290624_508AC0000000051",
+       "status": "UnEnforced",
+       "enforcement_date": "2029-06-24",
+       "promulgate_date": "2026-06-25",
+       "amendment_title": "社会福祉法等の一部を改正する法律",
+       "amendment_num": "令和八年法律第五十一号"
+      },
+      {
+       "revision_id": "211AC0000000070_20281211_507AC0000000087",
+       "status": "UnEnforced",
+       "enforcement_date": "2028-12-11",
+       "promulgate_date": "2025-12-12",
+       "amendment_title": "医療法等の一部を改正する法律",
+       "amendment_num": "令和七年法律第八十七号"
+      },
+      {
+       "revision_id": "211AC0000000070_20280604_508AC0000000031",
+       "status": "UnEnforced",
+       "enforcement_date": "2028-06-04",
+       "promulgate_date": "2026-06-05",
+       "amendment_title": "健康保険法等の一部を改正する法律",
+       "amendment_num": "令和八年法律第三十一号"
+      },
+      {
+       "revision_id": "211AC0000000070_20271001_507AC0000000074",
+       "status": "UnEnforced",
+       "enforcement_date": "2027-10-01",
+       "promulgate_date": "2025-06-20",
+       "amendment_title": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+       "amendment_num": "令和七年法律第七十四号"
+      },
+      {
+       "revision_id": "211AC0000000070_20270520_507AC0000000037",
+       "status": "UnEnforced",
+       "enforcement_date": "2027-05-20",
+       "promulgate_date": "2025-05-21",
+       "amendment_title": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律",
+       "amendment_num": "令和七年法律第三十七号"
+      },
+      {
+       "revision_id": "211AC0000000070_20270401_508AC0000000051",
+       "status": "UnEnforced",
+       "enforcement_date": "2027-04-01",
+       "promulgate_date": "2026-06-25",
+       "amendment_title": "社会福祉法等の一部を改正する法律",
+       "amendment_num": "令和八年法律第五十一号"
+      },
+      {
+       "revision_id": "211AC0000000070_20270401_508AC0000000031",
+       "status": "UnEnforced",
+       "enforcement_date": "2027-04-01",
+       "promulgate_date": "2026-06-05",
+       "amendment_title": "健康保険法等の一部を改正する法律",
+       "amendment_num": "令和八年法律第三十一号"
+      }
+     ],
+     "changed_articles": 20
+    }
+   ]
+  },
+  {
+   "id": "kounen",
+   "name": "厚生年金保険法",
+   "laws": [
+    {
+     "law_id": "329AC0000000115",
+     "title": "厚生年金保険法",
+     "abbrev": "厚生年金法",
+     "law_num": "昭和二十九年法律第百十五号",
+     "enforcement_date": "2026-12-01",
+     "article_count": 221,
+     "revisions": [
+      {
+       "revision_id": "329AC0000000115_20291001_507AC0000000074",
+       "status": "UnEnforced",
+       "enforcement_date": "2029-10-01",
+       "promulgate_date": "2025-06-20",
+       "amendment_title": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+       "amendment_num": "令和七年法律第七十四号"
+      },
+      {
+       "revision_id": "329AC0000000115_20290901_507AC0000000074",
+       "status": "UnEnforced",
+       "enforcement_date": "2029-09-01",
+       "promulgate_date": "2025-06-20",
+       "amendment_title": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+       "amendment_num": "令和七年法律第七十四号"
+      },
+      {
+       "revision_id": "329AC0000000115_20290619_507AC0000000074",
+       "status": "UnEnforced",
+       "enforcement_date": "2029-06-19",
+       "promulgate_date": "2025-06-20",
+       "amendment_title": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+       "amendment_num": "令和七年法律第七十四号"
+      },
+      {
+       "revision_id": "329AC0000000115_20290401_507AC0000000074",
+       "status": "UnEnforced",
+       "enforcement_date": "2029-04-01",
+       "promulgate_date": "2025-06-20",
+       "amendment_title": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+       "amendment_num": "令和七年法律第七十四号"
+      },
+      {
+       "revision_id": "329AC0000000115_20280901_507AC0000000074",
+       "status": "UnEnforced",
+       "enforcement_date": "2028-09-01",
+       "promulgate_date": "2025-06-20",
+       "amendment_title": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+       "amendment_num": "令和七年法律第七十四号"
+      },
+      {
+       "revision_id": "329AC0000000115_20280613_505AC0000000053",
+       "status": "UnEnforced",
+       "enforcement_date": "2028-06-13",
+       "promulgate_date": "2023-06-14",
+       "amendment_title": "民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律",
+       "amendment_num": "令和五年法律第五十三号"
+      },
+      {
+       "revision_id": "329AC0000000115_20280401_507AC0000000074",
+       "status": "UnEnforced",
+       "enforcement_date": "2028-04-01",
+       "promulgate_date": "2025-06-20",
+       "amendment_title": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+       "amendment_num": "令和七年法律第七十四号"
+      },
+      {
+       "revision_id": "329AC0000000115_20271001_507AC0000000074",
+       "status": "UnEnforced",
+       "enforcement_date": "2027-10-01",
+       "promulgate_date": "2025-06-20",
+       "amendment_title": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+       "amendment_num": "令和七年法律第七十四号"
+      }
+     ],
+     "changed_articles": 1
+    }
+   ]
+  },
+  {
+   "id": "kokunen",
+   "name": "国民年金法",
+   "laws": [
+    {
+     "law_id": "334AC0000000141",
+     "title": "国民年金法",
+     "abbrev": "",
+     "law_num": "昭和三十四年法律第百四十一号",
+     "enforcement_date": "2026-10-01",
+     "article_count": 267,
+     "revisions": [
+      {
+       "revision_id": "334AC0000000141_20290619_507AC0000000074",
+       "status": "UnEnforced",
+       "enforcement_date": "2029-06-19",
+       "promulgate_date": "2025-06-20",
+       "amendment_title": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+       "amendment_num": "令和七年法律第七十四号"
+      },
+      {
+       "revision_id": "334AC0000000141_20280401_507AC0000000074",
+       "status": "UnEnforced",
+       "enforcement_date": "2028-04-01",
+       "promulgate_date": "2025-06-20",
+       "amendment_title": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+       "amendment_num": "令和七年法律第七十四号"
+      },
+      {
+       "revision_id": "334AC0000000141_20271205_507AC0000000057",
+       "status": "UnEnforced",
+       "enforcement_date": "2027-12-05",
+       "promulgate_date": "2025-06-06",
+       "amendment_title": "譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律",
+       "amendment_num": "令和七年法律第五十七号"
+      },
+      {
+       "revision_id": "334AC0000000141_20271001_507AC0000000074",
+       "status": "UnEnforced",
+       "enforcement_date": "2027-10-01",
+       "promulgate_date": "2025-06-20",
+       "amendment_title": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+       "amendment_num": "令和七年法律第七十四号"
+      },
+      {
+       "revision_id": "334AC0000000141_20261001_507AC0000000074",
+       "status": "CurrentEnforced",
+       "enforcement_date": "2026-10-01",
+       "promulgate_date": "2025-06-20",
+       "amendment_title": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+       "amendment_num": "令和七年法律第七十四号"
+      },
+      {
+       "revision_id": "334AC0000000141_20261001_506AC0000000047",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2026-10-01",
+       "promulgate_date": "2024-06-12",
+       "amendment_title": "子ども・子育て支援法等の一部を改正する法律",
+       "amendment_num": "令和六年法律第四十七号"
+      },
+      {
+       "revision_id": "334AC0000000141_20260525_506AC0000000052",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2026-05-25",
+       "promulgate_date": "2024-06-14",
+       "amendment_title": "事業性融資の推進等に関する法律",
+       "amendment_num": "令和六年法律第五十二号"
+      },
+      {
+       "revision_id": "334AC0000000141_20260401_507AC0000000074",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2026-04-01",
+       "promulgate_date": "2025-06-20",
+       "amendment_title": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+       "amendment_num": "令和七年法律第七十四号"
+      }
+     ],
+     "changed_articles": 0
+    }
+   ]
+  },
+  {
+   "id": "shaippan",
+   "name": "社会保険に関する一般常識",
+   "laws": [
+    {
+     "law_id": "333AC0000000192",
+     "title": "国民健康保険法",
+     "abbrev": "国健保法,国保法",
+     "law_num": "昭和三十三年法律第百九十二号",
+     "enforcement_date": "2026-10-01",
+     "article_count": 190,
+     "revisions": [
+      {
+       "revision_id": "333AC0000000192_20290624_508AC0000000051",
+       "status": "UnEnforced",
+       "enforcement_date": "2029-06-24",
+       "promulgate_date": "2026-06-25",
+       "amendment_title": "社会福祉法等の一部を改正する法律",
+       "amendment_num": "令和八年法律第五十一号"
+      },
+      {
+       "revision_id": "333AC0000000192_20281211_507AC0000000087",
+       "status": "UnEnforced",
+       "enforcement_date": "2028-12-11",
+       "promulgate_date": "2025-12-12",
+       "amendment_title": "医療法等の一部を改正する法律",
+       "amendment_num": "令和七年法律第八十七号"
+      },
+      {
+       "revision_id": "333AC0000000192_20280624_508AC0000000051",
+       "status": "UnEnforced",
+       "enforcement_date": "2028-06-24",
+       "promulgate_date": "2026-06-25",
+       "amendment_title": "社会福祉法等の一部を改正する法律",
+       "amendment_num": "令和八年法律第五十一号"
+      },
+      {
+       "revision_id": "333AC0000000192_20280604_508AC0000000031",
+       "status": "UnEnforced",
+       "enforcement_date": "2028-06-04",
+       "promulgate_date": "2026-06-05",
+       "amendment_title": "健康保険法等の一部を改正する法律",
+       "amendment_num": "令和八年法律第三十一号"
+      },
+      {
+       "revision_id": "333AC0000000192_20280401_508AC0000000031",
+       "status": "UnEnforced",
+       "enforcement_date": "2028-04-01",
+       "promulgate_date": "2026-06-05",
+       "amendment_title": "健康保険法等の一部を改正する法律",
+       "amendment_num": "令和八年法律第三十一号"
+      },
+      {
+       "revision_id": "333AC0000000192_20270401_508AC0000000051",
+       "status": "UnEnforced",
+       "enforcement_date": "2027-04-01",
+       "promulgate_date": "2026-06-25",
+       "amendment_title": "社会福祉法等の一部を改正する法律",
+       "amendment_num": "令和八年法律第五十一号"
+      },
+      {
+       "revision_id": "333AC0000000192_20270401_508AC0000000031",
+       "status": "UnEnforced",
+       "enforcement_date": "2027-04-01",
+       "promulgate_date": "2026-06-05",
+       "amendment_title": "健康保険法等の一部を改正する法律",
+       "amendment_num": "令和八年法律第三十一号"
+      },
+      {
+       "revision_id": "333AC0000000192_20270401_507AC0000000087",
+       "status": "UnEnforced",
+       "enforcement_date": "2027-04-01",
+       "promulgate_date": "2025-12-12",
+       "amendment_title": "医療法等の一部を改正する法律",
+       "amendment_num": "令和七年法律第八十七号"
+      }
+     ],
+     "changed_articles": 24
+    },
+    {
+     "law_id": "357AC0000000080",
+     "title": "高齢者の医療の確保に関する法律",
+     "abbrev": "高齢者医療確保法",
+     "law_num": "昭和五十七年法律第八十号",
+     "enforcement_date": "2026-10-01",
+     "article_count": 202,
+     "revisions": [
+      {
+       "revision_id": "357AC0000000080_20310604_508AC0000000031",
+       "status": "UnEnforced",
+       "enforcement_date": "2031-06-04",
+       "promulgate_date": "2026-06-05",
+       "amendment_title": "健康保険法等の一部を改正する法律",
+       "amendment_num": "令和八年法律第三十一号"
+      },
+      {
+       "revision_id": "357AC0000000080_20290624_508AC0000000051",
+       "status": "UnEnforced",
+       "enforcement_date": "2029-06-24",
+       "promulgate_date": "2026-06-25",
+       "amendment_title": "社会福祉法等の一部を改正する法律",
+       "amendment_num": "令和八年法律第五十一号"
+      },
+      {
+       "revision_id": "357AC0000000080_20281211_507AC0000000087",
+       "status": "UnEnforced",
+       "enforcement_date": "2028-12-11",
+       "promulgate_date": "2025-12-12",
+       "amendment_title": "医療法等の一部を改正する法律",
+       "amendment_num": "令和七年法律第八十七号"
+      },
+      {
+       "revision_id": "357AC0000000080_20280624_508AC0000000051",
+       "status": "UnEnforced",
+       "enforcement_date": "2028-06-24",
+       "promulgate_date": "2026-06-25",
+       "amendment_title": "社会福祉法等の一部を改正する法律",
+       "amendment_num": "令和八年法律第五十一号"
+      },
+      {
+       "revision_id": "357AC0000000080_20280604_508AC0000000031",
+       "status": "UnEnforced",
+       "enforcement_date": "2028-06-04",
+       "promulgate_date": "2026-06-05",
+       "amendment_title": "健康保険法等の一部を改正する法律",
+       "amendment_num": "令和八年法律第三十一号"
+      },
+      {
+       "revision_id": "357AC0000000080_20270520_507AC0000000037",
+       "status": "UnEnforced",
+       "enforcement_date": "2027-05-20",
+       "promulgate_date": "2025-05-21",
+       "amendment_title": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律",
+       "amendment_num": "令和七年法律第三十七号"
+      },
+      {
+       "revision_id": "357AC0000000080_20270401_508AC0000000051",
+       "status": "UnEnforced",
+       "enforcement_date": "2027-04-01",
+       "promulgate_date": "2026-06-25",
+       "amendment_title": "社会福祉法等の一部を改正する法律",
+       "amendment_num": "令和八年法律第五十一号"
+      },
+      {
+       "revision_id": "357AC0000000080_20270401_508AC0000000031",
+       "status": "UnEnforced",
+       "enforcement_date": "2027-04-01",
+       "promulgate_date": "2026-06-05",
+       "amendment_title": "健康保険法等の一部を改正する法律",
+       "amendment_num": "令和八年法律第三十一号"
+      }
+     ],
+     "changed_articles": 51
+    },
+    {
+     "law_id": "409AC0000000123",
+     "title": "介護保険法",
+     "abbrev": "",
+     "law_num": "平成九年法律第百二十三号",
+     "enforcement_date": "2026-12-18",
+     "article_count": 405,
+     "revisions": [
+      {
+       "revision_id": "409AC0000000123_20290624_508AC0000000051",
+       "status": "UnEnforced",
+       "enforcement_date": "2029-06-24",
+       "promulgate_date": "2026-06-25",
+       "amendment_title": "社会福祉法等の一部を改正する法律",
+       "amendment_num": "令和八年法律第五十一号"
+      },
+      {
+       "revision_id": "409AC0000000123_20281211_507AC0000000087",
+       "status": "UnEnforced",
+       "enforcement_date": "2028-12-11",
+       "promulgate_date": "2025-12-12",
+       "amendment_title": "医療法等の一部を改正する法律",
+       "amendment_num": "令和七年法律第八十七号"
+      },
+      {
+       "revision_id": "409AC0000000123_20280624_508AC0000000051",
+       "status": "UnEnforced",
+       "enforcement_date": "2028-06-24",
+       "promulgate_date": "2026-06-25",
+       "amendment_title": "社会福祉法等の一部を改正する法律",
+       "amendment_num": "令和八年法律第五十一号"
+      },
+      {
+       "revision_id": "409AC0000000123_20280617_508AC0000000098",
+       "status": "UnEnforced",
+       "enforcement_date": "2028-06-17",
+       "promulgate_date": "2026-12-18",
+       "amendment_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+       "amendment_num": "令和八年法律第九十八号"
+      },
+      {
+       "revision_id": "409AC0000000123_20271224_508AC0000000051",
+       "status": "UnEnforced",
+       "enforcement_date": "2027-12-24",
+       "promulgate_date": "2026-06-25",
+       "amendment_title": "社会福祉法等の一部を改正する法律",
+       "amendment_num": "令和八年法律第五十一号"
+      },
+      {
+       "revision_id": "409AC0000000123_20270401_508AC0000000051",
+       "status": "UnEnforced",
+       "enforcement_date": "2027-04-01",
+       "promulgate_date": "2026-06-25",
+       "amendment_title": "社会福祉法等の一部を改正する法律",
+       "amendment_num": "令和八年法律第五十一号"
+      },
+      {
+       "revision_id": "409AC0000000123_20270401_508AC0000000031",
+       "status": "UnEnforced",
+       "enforcement_date": "2027-04-01",
+       "promulgate_date": "2026-06-05",
+       "amendment_title": "健康保険法等の一部を改正する法律",
+       "amendment_num": "令和八年法律第三十一号"
+      },
+      {
+       "revision_id": "409AC0000000123_20270401_507AC0000000087",
+       "status": "UnEnforced",
+       "enforcement_date": "2027-04-01",
+       "promulgate_date": "2025-12-12",
+       "amendment_title": "医療法等の一部を改正する法律",
+       "amendment_num": "令和七年法律第八十七号"
+      }
+     ],
+     "changed_articles": 2
+    },
+    {
+     "law_id": "314AC0000000073",
+     "title": "船員保険法",
+     "abbrev": "",
+     "law_num": "昭和十四年法律第七十三号",
+     "enforcement_date": "2026-10-01",
+     "article_count": 184,
+     "revisions": [
+      {
+       "revision_id": "314AC0000000073_20290624_508AC0000000051",
+       "status": "UnEnforced",
+       "enforcement_date": "2029-06-24",
+       "promulgate_date": "2026-06-25",
+       "amendment_title": "社会福祉法等の一部を改正する法律",
+       "amendment_num": "令和八年法律第五十一号"
+      },
+      {
+       "revision_id": "314AC0000000073_20281211_507AC0000000087",
+       "status": "UnEnforced",
+       "enforcement_date": "2028-12-11",
+       "promulgate_date": "2025-12-12",
+       "amendment_title": "医療法等の一部を改正する法律",
+       "amendment_num": "令和七年法律第八十七号"
+      },
+      {
+       "revision_id": "314AC0000000073_20280604_508AC0000000031",
+       "status": "UnEnforced",
+       "enforcement_date": "2028-06-04",
+       "promulgate_date": "2026-06-05",
+       "amendment_title": "健康保険法等の一部を改正する法律",
+       "amendment_num": "令和八年法律第三十一号"
+      },
+      {
+       "revision_id": "314AC0000000073_20280401_507AC0000000074",
+       "status": "UnEnforced",
+       "enforcement_date": "2028-04-01",
+       "promulgate_date": "2025-06-20",
+       "amendment_title": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+       "amendment_num": "令和七年法律第七十四号"
+      },
+      {
+       "revision_id": "314AC0000000073_20270401_508AC0000000060",
+       "status": "UnEnforced",
+       "enforcement_date": "2027-04-01",
+       "promulgate_date": "2026-07-17",
+       "amendment_title": "労働者災害補償保険法等の一部を改正する法律",
+       "amendment_num": "令和八年法律第六十号"
+      },
+      {
+       "revision_id": "314AC0000000073_20270401_508AC0000000051",
+       "status": "UnEnforced",
+       "enforcement_date": "2027-04-01",
+       "promulgate_date": "2026-06-25",
+       "amendment_title": "社会福祉法等の一部を改正する法律",
+       "amendment_num": "令和八年法律第五十一号"
+      },
+      {
+       "revision_id": "314AC0000000073_20270401_508AC0000000031",
+       "status": "UnEnforced",
+       "enforcement_date": "2027-04-01",
+       "promulgate_date": "2026-06-05",
+       "amendment_title": "健康保険法等の一部を改正する法律",
+       "amendment_num": "令和八年法律第三十一号"
+      },
+      {
+       "revision_id": "314AC0000000073_20270401_507AC0000000087",
+       "status": "UnEnforced",
+       "enforcement_date": "2027-04-01",
+       "promulgate_date": "2025-12-12",
+       "amendment_title": "医療法等の一部を改正する法律",
+       "amendment_num": "令和七年法律第八十七号"
+      }
+     ],
+     "changed_articles": 8
+    },
+    {
+     "law_id": "413AC0000000050",
+     "title": "確定給付企業年金法",
+     "abbrev": "ＤＢ法",
+     "law_num": "平成十三年法律第五十号",
+     "enforcement_date": "2026-12-01",
+     "article_count": 156,
+     "revisions": [
+      {
+       "revision_id": "413AC0000000050_20300619_507AC0000000074",
+       "status": "UnEnforced",
+       "enforcement_date": "2030-06-19",
+       "promulgate_date": "2025-06-20",
+       "amendment_title": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+       "amendment_num": "令和七年法律第七十四号"
+      },
+      {
+       "revision_id": "413AC0000000050_20280401_507AC0000000074",
+       "status": "UnEnforced",
+       "enforcement_date": "2028-04-01",
+       "promulgate_date": "2025-06-20",
+       "amendment_title": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+       "amendment_num": "令和七年法律第七十四号"
+      },
+      {
+       "revision_id": "413AC0000000050_20261201_507AC0000000074",
+       "status": "CurrentEnforced",
+       "enforcement_date": "2026-12-01",
+       "promulgate_date": "2025-06-20",
+       "amendment_title": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+       "amendment_num": "令和七年法律第七十四号"
+      },
+      {
+       "revision_id": "413AC0000000050_20260401_507AC0000000074",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2026-04-01",
+       "promulgate_date": "2025-06-20",
+       "amendment_title": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+       "amendment_num": "令和七年法律第七十四号"
+      },
+      {
+       "revision_id": "413AC0000000050_20250620_507AC0000000074",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2025-06-20",
+       "promulgate_date": "2025-06-20",
+       "amendment_title": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+       "amendment_num": "令和七年法律第七十四号"
+      },
+      {
+       "revision_id": "413AC0000000050_20250601_504AC0000000068",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2025-06-01",
+       "promulgate_date": "2022-06-17",
+       "amendment_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
+       "amendment_num": "令和四年法律第六十八号"
+      },
+      {
+       "revision_id": "413AC0000000050_20220617_504AC0000000068",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2022-06-17",
+       "promulgate_date": "2022-06-17",
+       "amendment_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
+       "amendment_num": "令和四年法律第六十八号"
+      },
+      {
+       "revision_id": "413AC0000000050_20220501_502AC0000000040",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2022-05-01",
+       "promulgate_date": "2020-06-05",
+       "amendment_title": "年金制度の機能強化のための国民年金法等の一部を改正する法律",
+       "amendment_num": "令和二年法律第四十号"
+      }
+     ],
+     "changed_articles": 0
+    },
+    {
+     "law_id": "413AC0000000088",
+     "title": "確定拠出年金法",
+     "abbrev": "日本版４０１ｋ法,ＤＣ法",
+     "law_num": "平成十三年法律第八十八号",
+     "enforcement_date": "2026-12-01",
+     "article_count": 147,
+     "revisions": [
+      {
+       "revision_id": "413AC0000000088_20300619_507AC0000000074",
+       "status": "UnEnforced",
+       "enforcement_date": "2030-06-19",
+       "promulgate_date": "2025-06-20",
+       "amendment_title": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+       "amendment_num": "令和七年法律第七十四号"
+      },
+      {
+       "revision_id": "413AC0000000088_20261201_507AC0000000074",
+       "status": "CurrentEnforced",
+       "enforcement_date": "2026-12-01",
+       "promulgate_date": "2025-06-20",
+       "amendment_title": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+       "amendment_num": "令和七年法律第七十四号"
+      },
+      {
+       "revision_id": "413AC0000000088_20260401_507AC0000000074",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2026-04-01",
+       "promulgate_date": "2025-06-20",
+       "amendment_title": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+       "amendment_num": "令和七年法律第七十四号"
+      },
+      {
+       "revision_id": "413AC0000000088_20250620_507AC0000000074",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2025-06-20",
+       "promulgate_date": "2025-06-20",
+       "amendment_title": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+       "amendment_num": "令和七年法律第七十四号"
+      },
+      {
+       "revision_id": "413AC0000000088_20250601_504AC0000000068",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2025-06-01",
+       "promulgate_date": "2022-06-17",
+       "amendment_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
+       "amendment_num": "令和四年法律第六十八号"
+      },
+      {
+       "revision_id": "413AC0000000088_20240401_505AC0000000063",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2024-04-01",
+       "promulgate_date": "2023-06-16",
+       "amendment_title": "デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律",
+       "amendment_num": "令和五年法律第六十三号"
+      },
+      {
+       "revision_id": "413AC0000000088_20230616_505AC0000000063",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2023-06-16",
+       "promulgate_date": "2023-06-16",
+       "amendment_title": "デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律",
+       "amendment_num": "令和五年法律第六十三号"
+      },
+      {
+       "revision_id": "413AC0000000088_20221001_502AC0000000040",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2022-10-01",
+       "promulgate_date": "2020-06-05",
+       "amendment_title": "年金制度の機能強化のための国民年金法等の一部を改正する法律",
+       "amendment_num": "令和二年法律第四十号"
+      }
+     ],
+     "changed_articles": 10
+    },
+    {
+     "law_id": "343AC1000000089",
+     "title": "社会保険労務士法",
+     "abbrev": "社労士法",
+     "law_num": "昭和四十三年法律第八十九号",
+     "enforcement_date": "2026-10-01",
+     "article_count": 130,
+     "revisions": [
+      {
+       "revision_id": "343AC1000000089_20300619_507AC0000000074",
+       "status": "UnEnforced",
+       "enforcement_date": "2030-06-19",
+       "promulgate_date": "2025-06-20",
+       "amendment_title": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+       "amendment_num": "令和七年法律第七十四号"
+      },
+      {
+       "revision_id": "343AC1000000089_20280613_505AC0000000053",
+       "status": "UnEnforced",
+       "enforcement_date": "2028-06-13",
+       "promulgate_date": "2023-06-14",
+       "amendment_title": "民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律",
+       "amendment_num": "令和五年法律第五十三号"
+      },
+      {
+       "revision_id": "343AC1000000089_20261001_507AC0000000063",
+       "status": "CurrentEnforced",
+       "enforcement_date": "2026-10-01",
+       "promulgate_date": "2025-06-11",
+       "amendment_title": "労働施策の総合的な推進並びに労働者の雇用の安定及び職業生活の充実等に関する法律等の一部を改正する法律",
+       "amendment_num": "令和七年法律第六十三号"
+      },
+      {
+       "revision_id": "343AC1000000089_20251001_507AC1000000077",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2025-10-01",
+       "promulgate_date": "2025-06-25",
+       "amendment_title": "社会保険労務士法の一部を改正する法律",
+       "amendment_num": "令和七年法律第七十七号"
+      },
+      {
+       "revision_id": "343AC1000000089_20251001_505AC0000000053",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2025-10-01",
+       "promulgate_date": "2023-06-14",
+       "amendment_title": "民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律",
+       "amendment_num": "令和五年法律第五十三号"
+      },
+      {
+       "revision_id": "343AC1000000089_20250705_507AC1000000077",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2025-07-05",
+       "promulgate_date": "2025-06-25",
+       "amendment_title": "社会保険労務士法の一部を改正する法律",
+       "amendment_num": "令和七年法律第七十七号"
+      },
+      {
+       "revision_id": "343AC1000000089_20250625_507AC1000000077",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2025-06-25",
+       "promulgate_date": "2025-06-25",
+       "amendment_title": "社会保険労務士法の一部を改正する法律",
+       "amendment_num": "令和七年法律第七十七号"
+      },
+      {
+       "revision_id": "343AC1000000089_20250620_507AC0000000074",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2025-06-20",
+       "promulgate_date": "2025-06-20",
+       "amendment_title": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+       "amendment_num": "令和七年法律第七十四号"
+      }
+     ],
+     "changed_articles": 2
+    },
+    {
+     "law_id": "328AC0000000206",
+     "title": "社会保険審査官及び社会保険審査会法",
+     "abbrev": "",
+     "law_num": "昭和二十八年法律第二百六号",
+     "enforcement_date": "2026-06-24",
+     "article_count": 63,
+     "revisions": [
+      {
+       "revision_id": "328AC0000000206_20300619_507AC0000000074",
+       "status": "UnEnforced",
+       "enforcement_date": "2030-06-19",
+       "promulgate_date": "2025-06-20",
+       "amendment_title": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+       "amendment_num": "令和七年法律第七十四号"
+      },
+      {
+       "revision_id": "328AC0000000206_20281223_508AC0000000046",
+       "status": "UnEnforced",
+       "enforcement_date": "2028-12-23",
+       "promulgate_date": "2026-06-24",
+       "amendment_title": "民法等の一部を改正する法律の施行に伴う関係法律の整備等に関する法律",
+       "amendment_num": "令和八年法律第四十六号"
+      },
+      {
+       "revision_id": "328AC0000000206_20260624_508AC0000000046",
+       "status": "CurrentEnforced",
+       "enforcement_date": "2026-06-24",
+       "promulgate_date": "2026-06-24",
+       "amendment_title": "民法等の一部を改正する法律の施行に伴う関係法律の整備等に関する法律",
+       "amendment_num": "令和八年法律第四十六号"
+      },
+      {
+       "revision_id": "328AC0000000206_20260521_505AC0000000063",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2026-05-21",
+       "promulgate_date": "2023-06-16",
+       "amendment_title": "デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律",
+       "amendment_num": "令和五年法律第六十三号"
+      },
+      {
+       "revision_id": "328AC0000000206_20250620_507AC0000000074",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2025-06-20",
+       "promulgate_date": "2025-06-20",
+       "amendment_title": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+       "amendment_num": "令和七年法律第七十四号"
+      },
+      {
+       "revision_id": "328AC0000000206_20250601_504AC0000000068",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2025-06-01",
+       "promulgate_date": "2022-06-17",
+       "amendment_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
+       "amendment_num": "令和四年法律第六十八号"
+      },
+      {
+       "revision_id": "328AC0000000206_20240401_505AC0000000063",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2024-04-01",
+       "promulgate_date": "2023-06-16",
+       "amendment_title": "デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律",
+       "amendment_num": "令和五年法律第六十三号"
+      },
+      {
+       "revision_id": "328AC0000000206_20230616_505AC0000000063",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2023-06-16",
+       "promulgate_date": "2023-06-16",
+       "amendment_title": "デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律",
+       "amendment_num": "令和五年法律第六十三号"
+      }
+     ],
+     "changed_articles": 1
+    },
+    {
+     "law_id": "346AC0000000073",
+     "title": "児童手当法",
+     "abbrev": "",
+     "law_num": "昭和四十六年法律第七十三号",
+     "enforcement_date": "2025-06-01",
+     "article_count": 34,
+     "revisions": [
+      {
+       "revision_id": "346AC0000000073_20250601_504AC0000000068",
+       "status": "CurrentEnforced",
+       "enforcement_date": "2025-06-01",
+       "promulgate_date": "2022-06-17",
+       "amendment_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
+       "amendment_num": "令和四年法律第六十八号"
+      },
+      {
+       "revision_id": "346AC0000000073_20241001_506AC0000000047",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2024-10-01",
+       "promulgate_date": "2024-06-12",
+       "amendment_title": "子ども・子育て支援法等の一部を改正する法律",
+       "amendment_num": "令和六年法律第四十七号"
+      },
+      {
+       "revision_id": "346AC0000000073_20240612_506AC0000000047",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2024-06-12",
+       "promulgate_date": "2024-06-12",
+       "amendment_title": "子ども・子育て支援法等の一部を改正する法律",
+       "amendment_num": "令和六年法律第四十七号"
+      },
+      {
+       "revision_id": "346AC0000000073_20240401_505AC0000000019",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2024-04-01",
+       "promulgate_date": "2023-05-08",
+       "amendment_title": "地方自治法の一部を改正する法律",
+       "amendment_num": "令和五年法律第十九号"
+      },
+      {
+       "revision_id": "346AC0000000073_20240401_504AC0100000052",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2024-04-01",
+       "promulgate_date": "2022-05-25",
+       "amendment_title": "困難な問題を抱える女性への支援に関する法律",
+       "amendment_num": "令和四年法律第五十二号"
+      },
+      {
+       "revision_id": "346AC0000000073_20240401_504AC0000000066",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2024-04-01",
+       "promulgate_date": "2022-06-15",
+       "amendment_title": "児童福祉法等の一部を改正する法律",
+       "amendment_num": "令和四年法律第六十六号"
+      },
+      {
+       "revision_id": "346AC0000000073_20220617_504AC0000000068",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2022-06-17",
+       "promulgate_date": "2022-06-17",
+       "amendment_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
+       "amendment_num": "令和四年法律第六十八号"
+      },
+      {
+       "revision_id": "346AC0000000073_20220601_503AC0000000050",
+       "status": "PreviousEnforced",
+       "enforcement_date": "2022-06-01",
+       "promulgate_date": "2021-05-28",
+       "amendment_title": "子ども・子育て支援法及び児童手当法の一部を改正する法律",
+       "amendment_num": "令和三年法律第五十号"
+      }
+     ],
+     "changed_articles": 1
+    }
+   ]
+  }
+ ]
+}
