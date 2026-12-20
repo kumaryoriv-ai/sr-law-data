@@ -6,6 +6,7 @@ Law data for "社労士 条文・法改正ナビ". It fetches the laws in the �
 - `data/index.json`: subjects → laws, revision dates
 - `data/laws/<law_id>.json`: current text (chapter → article → paragraph) and number cards
 - `data/changes.json`: per-article diffs for the latest and upcoming amendments
+- `data/topics.json`: amendment topics (hand-written background notes; only `reviewed` entries appear in the app)
 - `.github/workflows/update-data.yml`: weekly automatic update (sanity checked before publishing)
 
 Published URL (GitHub Pages): `https://kumaryoriv-ai.github.io/sr-law-data/data/`
