@@ -82,8 +82,8 @@
      "url": "https://www.mhlw.go.jp/stf/web_magazine/closeup/63.html"
     }
    ],
-   "status": "draft",
-   "reviewed_at": null
+   "status": "reviewed",
+   "reviewed_at": "2026-12-20"
   },
   {
    "id": "r7-087-shiharaikikin-kaiso",
@@ -103,8 +103,8 @@
      "url": "https://www.mhlw.go.jp/content/12401000/001654421.pdf"
     }
    ],
-   "status": "draft",
-   "reviewed_at": null
+   "status": "reviewed",
+   "reviewed_at": "2026-12-20"
   },
   {
    "id": "r7-087-kaigo-houkatsu-keikaku",
@@ -120,8 +120,8 @@
      "url": "https://www.mhlw.go.jp/content/12300000/001556762.pdf"
     }
    ],
-   "status": "draft",
-   "reviewed_at": null
+   "status": "reviewed",
+   "reviewed_at": "2026-12-20"
   },
   {
    "id": "r7-074-ideco-70",
@@ -141,8 +141,8 @@
      "url": "https://www.mhlw.go.jp/content/12401000/001592624.pdf"
     }
    ],
-   "status": "draft",
-   "reviewed_at": null
+   "status": "reviewed",
+   "reviewed_at": "2026-12-20"
   },
   {
    "id": "r7-074-hyoujun-houshu-joukan",
@@ -162,8 +162,8 @@
      "url": "https://www.mhlw.go.jp/content/12401000/001592624.pdf"
     }
    ],
-   "status": "draft",
-   "reviewed_at": null
+   "status": "reviewed",
+   "reviewed_at": "2026-12-20"
   },
   {
    "id": "r6-026-koyou-tekiyou-10h",
@@ -183,8 +183,8 @@
      "url": "https://www.mhlw.go.jp/content/11601000/001266437.pdf"
     }
    ],
-   "status": "draft",
-   "reviewed_at": null
+   "status": "reviewed",
+   "reviewed_at": "2026-12-20"
   }
  ]
 }
