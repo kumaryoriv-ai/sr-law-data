@@ -14,3 +14,10 @@ Published URL (GitHub Pages): `https://kumaryoriv-ai.github.io/sr-law-data/data/
 ## Source and terms of use
 出典：e-Gov法令検索（https://laws.e-gov.go.jp/）の法令データをもとに編集・加工して作成（公共データ利用規約 PDL1.0）。
 This data is not created by the Japanese government or any of its ministries. The diffs are a machine comparison at the article level and exclude supplementary provisions and cabinet/ministerial orders. Always confirm against the official gazette (官報) and the original text on e-Gov.
+
+## Free web pages
+
+`tools/build_site.py` turns `data/` into static pages: one per article
+(`laws/<law_id>/<article>.html`), one per law, an amendments page
+(`changes.html`, showing only topics with status `reviewed`), plus
+`sitemap.xml`. The weekly workflow rebuilds them after the data.

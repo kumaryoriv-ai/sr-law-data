@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write   # only to push data/ back (nothing else allowed)
+  contents: write   # only to push data/ and the generated pages back
 
 concurrency:
   group: update-data
@@ -22,12 +22,14 @@ jobs:
           persist-credentials: true
       - name: Build data from e-Gov
         run: python3 tools/build_data.py
+      - name: Build web pages
+        run: python3 tools/build_site.py
       - name: Commit if changed
         run: |
-          if git diff --quiet -- data; then echo "no changes"; exit 0; fi
+          if [ -z "$(git status --porcelain -- data laws index.html changes.html sitemap.xml robots.txt)" ]; then echo "no changes"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data
+          git add -A data laws index.html changes.html sitemap.xml robots.txt
           git commit -m "Update law data from e-Gov ($(date -u +%Y-%m-%d))"
           git pull --rebase origin main
           git push
