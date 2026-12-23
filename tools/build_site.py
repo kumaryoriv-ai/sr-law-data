@@ -16,7 +16,7 @@ import shutil
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 BASE = "https://kumaryoriv-ai.github.io/sr-law-data/"
-APP_NAME = "社労士 法改正ナビ"
+APP_NAME = "社労士法令辞典"
 APP_URL = ""  # App Store URL, set after release
 
 e = html.escape
@@ -57,10 +57,10 @@ def page(path, title, desc, body, crumbs=()):
 <title>{e(title)}</title><meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{BASE}{path}">
 <style>{CSS}</style></head>
-<body><header class="top"><div><a class="brand" href="{up}index.html">社労士 <span>法改正</span>ナビ</a>
+<body><header class="top"><div><a class="brand" href="{up}index.html">社労士<span>法令</span>辞典</a>
 <a href="{up}laws/index.html">条文</a><a href="{up}changes.html">法改正</a></div></header>
 <main>{crumb}{body}
-<div class="cta">マーカーと見え消し、ピックアップ問題、忘却曲線での復習、すべての改正の新旧対照は<b>アプリ版</b>で。{app}</div>
+<div class="cta">マーカーと見え消し、ピックアップ問題、忘却曲線での復習、すべての改正の新旧対照は<b>アプリ版</b>で（1週間無料、その後月額300円）。{app}</div>
 <footer>出典：<a href="https://laws.e-gov.go.jp/">e-Gov法令検索</a>の法令データ（公共データ利用規約 第1.0版）をもとに編集・加工して作成しています。国や行政機関が作成したものではありません。
 非公式の学習用の情報で、法的助言ではありません。附則と政令・省令は含みません。最終的な確認は原文で行ってください。
 <br><a href="{up}support.html">サポート</a> ・ <a href="{up}privacy.html">プライバシーポリシー</a> ・ <a href="{up}tokushoho.html">特定商取引法に基づく表記</a></footer>

@@ -1,6 +1,6 @@
 # sr-law-data
 
-Law data for "社労士 法改正ナビ". It fetches the laws in the 社労士 exam scope (29 laws) from the e-Gov Law API v2 and publishes the article text, amendment diffs, and number/deadline cards as static JSON.
+Law data for "社労士法令辞典". It fetches the laws in the 社労士 exam scope (29 laws) from the e-Gov Law API v2 and publishes the article text, amendment diffs, and number/deadline cards as static JSON.
 
 - `tools/build_data.py`: data generation script (Python 3 standard library only)
 - `data/index.json`: subjects → laws, revision dates
