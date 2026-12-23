@@ -63,7 +63,7 @@ def page(path, title, desc, body, crumbs=()):
 <div class="cta">マーカーと見え消し、ピックアップ問題、忘却曲線での復習、すべての改正の新旧対照は<b>アプリ版</b>で。{app}</div>
 <footer>出典：<a href="https://laws.e-gov.go.jp/">e-Gov法令検索</a>の法令データ（公共データ利用規約 第1.0版）をもとに編集・加工して作成しています。国や行政機関が作成したものではありません。
 非公式の学習用の情報で、法的助言ではありません。附則と政令・省令は含みません。最終的な確認は原文で行ってください。
-<br><a href="{up}privacy.html">プライバシーポリシー</a> ・ <a href="{up}tokushoho.html">特定商取引法に基づく表記</a></footer>
+<br><a href="{up}support.html">サポート</a> ・ <a href="{up}privacy.html">プライバシーポリシー</a> ・ <a href="{up}tokushoho.html">特定商取引法に基づく表記</a></footer>
 </main></body></html>
 """
     out = os.path.join(ROOT, path)
@@ -102,7 +102,7 @@ def main():
             changed.setdefault((c["law_id"], a["title"]), c)
 
     shutil.rmtree(os.path.join(ROOT, "laws"), ignore_errors=True)
-    urls = ["index.html", "laws/index.html", "changes.html"]
+    urls = ["index.html", "laws/index.html", "changes.html", "support.html"]
 
     tree = []
     for s in idx["subjects"]:
