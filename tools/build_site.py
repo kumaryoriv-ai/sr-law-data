@@ -56,6 +56,10 @@ def page(path, title, desc, body, crumbs=()):
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)}</title><meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{BASE}{path}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="{APP_NAME}">
+<meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
+<meta property="og:url" content="{BASE}{path}"><meta property="og:image" content="{BASE}icon.png">
+<meta name="twitter:card" content="summary"><link rel="icon" href="{up}icon.png">
 <style>{CSS}</style></head>
 <body><header class="top"><div><a class="brand" href="{up}index.html">社労士<span>法令</span>辞典</a>
 <a href="{up}laws/index.html">条文</a><a href="{up}changes.html">法改正</a></div></header>
