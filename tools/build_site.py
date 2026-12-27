@@ -30,7 +30,7 @@ CSS = """/* Design spec: docs/design-system.md in the app repository. One 4px sp
 --margin:var(--space-4);--measure:720px;--tap:44px;
 --bg:light-dark(#fff,#141518);--ink:light-dark(#16181c,#ecebe6);--sub:light-dark(#5d6068,#a3a39c);
 --plane:light-dark(#efede7,#1f2125);--line:light-dark(#dcd9d1,#33353a);
---accent:light-dark(#c8371b,#ff7a5c);--accent-fill:#c8371b;--on-accent:#fff}
+--accent:light-dark(#b5321a,#ff7a5c);--accent-fill:#b5321a;--on-accent:#fff}
 @media (min-width:600px){:root{--margin:var(--space-6)}}
 @media (min-width:840px){:root{--margin:var(--space-8)}}
 *{box-sizing:border-box}
@@ -61,7 +61,7 @@ th,td{text-align:left;vertical-align:top;padding:var(--space-3) var(--space-2);b
 th{width:32%;font-weight:700}
 @media (max-width:599px){th,td{display:block;width:auto;border:0;padding:var(--space-1) 0}tr{display:block;padding:var(--space-3) 0;border-bottom:1px solid var(--line)}}
 footer{font-size:var(--text-caption);color:var(--sub);border-top:1px solid var(--line);margin-top:var(--space-8);padding-top:var(--space-3)}
-footer a{display:inline-block;padding:var(--space-2) 0}
+footer nav{display:flex;flex-wrap:wrap;column-gap:var(--space-4);margin-top:var(--space-2)}footer nav a{display:inline-flex;align-items:center;min-height:var(--tap)}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}"""
 
 
@@ -93,7 +93,7 @@ def page(path, title, desc, body, crumbs=()):
 <div class="cta">マーカーと見え消し、ピックアップ問題、忘却曲線での復習、すべての改正の新旧対照は<b>アプリ版</b>で（1週間無料、その後月額500円・年額4,800円）。{app}</div>
 <footer>出典：<a href="https://laws.e-gov.go.jp/">e-Gov法令検索</a>の法令データ（公共データ利用規約 第1.0版）をもとに編集・加工して作成しています。国や行政機関が作成したものではありません。
 非公式の学習用の情報で、法的助言ではありません。附則と政令・省令は含みません。最終的な確認は原文で行ってください。
-<br><a href="{up}support.html">サポート</a> ・ <a href="{up}privacy.html">プライバシーポリシー</a> ・ <a href="{up}tokushoho.html">特定商取引法に基づく表記</a></footer>
+<nav><a href="{up}support.html">サポート</a><a href="{up}privacy.html">プライバシーポリシー</a><a href="{up}tokushoho.html">特定商取引法に基づく表記</a></nav></footer>
 </main></body></html>
 """
     out = os.path.join(ROOT, path)
