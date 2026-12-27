@@ -21,22 +21,48 @@ APP_URL = ""  # App Store URL, set after release
 
 e = html.escape
 
-CSS = """:root{color-scheme:light dark;--bg:light-dark(#fff,#141518);--ink:light-dark(#16181c,#ecebe6);
---sub:light-dark(#5d6068,#a3a39c);--plane:light-dark(#efede7,#1f2125);--line:light-dark(#dcd9d1,#33353a);
---shu:light-dark(#c8371b,#ff6a4a)}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.9 system-ui,-apple-system,"Hiragino Sans",sans-serif}
-main{max-width:760px;margin:0 auto;padding:20px 16px 48px}a{color:var(--shu)}
-header.top{border-bottom:1px solid var(--line)}header.top div{max-width:760px;margin:0 auto;padding:10px 16px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
-header.top a{color:var(--ink);text-decoration:none}header.top .brand{font-weight:700}header.top .brand span{color:var(--shu)}
-nav.crumb{font-size:13px;color:var(--sub)}nav.crumb a{color:var(--sub)}
-h1{font-size:24px;line-height:1.5;margin:12px 0}h2{font-size:18px;margin:28px 0 8px;padding-bottom:4px;border-bottom:1px solid var(--line)}
-.cap{color:var(--sub);font-size:14px}.para{margin:10px 0}.pn{color:var(--sub);margin-right:.4em}
-ul.arts{list-style:none;padding:0;margin:0}ul.arts li{padding:6px 0;border-bottom:1px solid var(--line)}
-.badge{display:inline-block;font-size:12px;padding:0 8px;border-radius:10px;background:var(--shu);color:#fff;margin-left:6px;vertical-align:2px}
-.cta{background:var(--plane);border-radius:12px;padding:14px 16px;margin:28px 0}.cta b{color:var(--shu)}
-.topic dt{font-weight:700;margin-top:10px}.topic dd{margin:0}
-.pager{display:flex;justify-content:space-between;gap:12px;margin-top:24px;font-size:14px}
-footer{font-size:12px;color:var(--sub);border-top:1px solid var(--line);margin-top:32px;padding-top:12px}"""
+CSS = """/* Design spec: docs/design-system.md in the app repository. One 4px spacing scale, Apple type ramp,
+   M3 breakpoints (600 / 840 / 1200). Do not use spacing values outside --space-*. */
+:root{color-scheme:light dark;
+--space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:20px;--space-6:24px;--space-8:32px;--space-10:40px;--space-12:48px;--space-16:64px;
+--radius-s:8px;--radius-m:12px;--radius-l:16px;--radius-pill:999px;
+--text-large:34px;--text-title1:28px;--text-title2:22px;--text-title3:20px;--text-body:17px;--text-callout:16px;--text-subhead:15px;--text-footnote:13px;--text-caption:12px;
+--margin:var(--space-4);--measure:720px;--tap:44px;
+--bg:light-dark(#fff,#141518);--ink:light-dark(#16181c,#ecebe6);--sub:light-dark(#5d6068,#a3a39c);
+--plane:light-dark(#efede7,#1f2125);--line:light-dark(#dcd9d1,#33353a);
+--accent:light-dark(#c8371b,#ff7a5c);--accent-fill:#c8371b;--on-accent:#fff}
+@media (min-width:600px){:root{--margin:var(--space-6)}}
+@media (min-width:840px){:root{--margin:var(--space-8)}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:var(--text-body)/1.8 -apple-system,system-ui,"Hiragino Sans","Hiragino Kaku Gothic ProN",sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:calc(var(--measure) + 2 * var(--margin));margin:0 auto;padding:var(--space-5) var(--margin) var(--space-12)}
+a{color:var(--accent);text-underline-offset:.2em}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:var(--radius-s)}
+header.top{border-bottom:1px solid var(--line)}
+header.top div{max-width:calc(var(--measure) + 2 * var(--margin));margin:0 auto;padding:0 var(--margin);display:flex;gap:var(--space-4);align-items:center;flex-wrap:wrap;min-height:var(--space-12)}
+header.top a{color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;min-height:var(--tap)}
+header.top .brand{font-weight:700}header.top .brand span{color:var(--accent)}
+nav.crumb{font-size:var(--text-footnote);color:var(--sub)}nav.crumb a{color:var(--sub)}
+h1{font-size:var(--text-title1);line-height:1.4;margin:var(--space-3) 0}
+h2{font-size:var(--text-title3);line-height:1.5;margin:var(--space-8) 0 var(--space-2);padding-bottom:var(--space-1);border-bottom:1px solid var(--line)}
+h3{font-size:var(--text-body);margin:var(--space-6) 0 var(--space-2)}
+p{margin:var(--space-3) 0}
+.cap{color:var(--sub);font-size:var(--text-subhead)}.para{margin:var(--space-3) 0}.pn{color:var(--sub);margin-right:var(--space-2)}
+ul.arts{list-style:none;padding:0;margin:0}
+ul.arts li{display:flex;align-items:center;flex-wrap:wrap;gap:var(--space-2);min-height:var(--tap);padding:var(--space-2) 0;border-bottom:1px solid var(--line)}
+@media (min-width:840px){ul.arts.cols{display:grid;grid-template-columns:1fr 1fr;column-gap:var(--space-6)}}
+.badge{display:inline-block;font-size:var(--text-caption);line-height:1.6;padding:0 var(--space-2);border-radius:var(--radius-pill);background:var(--accent-fill);color:var(--on-accent);font-weight:700}
+.cta{background:var(--plane);border-radius:var(--radius-m);padding:var(--space-4);margin:var(--space-8) 0}.cta b{color:var(--accent)}
+.topic dt{font-weight:700;margin-top:var(--space-3)}.topic dd{margin:0}
+.pager{display:flex;justify-content:space-between;gap:var(--space-3);margin-top:var(--space-6);font-size:var(--text-subhead)}
+.pager a{display:inline-flex;align-items:center;min-height:var(--tap)}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;vertical-align:top;padding:var(--space-3) var(--space-2);border-bottom:1px solid var(--line)}
+th{width:32%;font-weight:700}
+@media (max-width:599px){th,td{display:block;width:auto;border:0;padding:var(--space-1) 0}tr{display:block;padding:var(--space-3) 0;border-bottom:1px solid var(--line)}}
+footer{font-size:var(--text-caption);color:var(--sub);border-top:1px solid var(--line);margin-top:var(--space-8);padding-top:var(--space-3)}
+footer a{display:inline-block;padding:var(--space-2) 0}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}"""
 
 
 def slug(num):
@@ -60,7 +86,7 @@ def page(path, title, desc, body, crumbs=()):
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{BASE}{path}"><meta property="og:image" content="{BASE}icon.png">
 <meta name="twitter:card" content="summary"><link rel="icon" href="{up}icon.png">
-<style>{CSS}</style></head>
+<link rel="stylesheet" href="{up}site.css"></head>
 <body><header class="top"><div><a class="brand" href="{up}index.html">社労士<span>法令</span>辞典</a>
 <a href="{up}laws/index.html">条文</a><a href="{up}changes.html">法改正</a></div></header>
 <main>{crumb}{body}
@@ -95,6 +121,8 @@ def is_deleted(a):
 
 
 def main():
+    with open(os.path.join(ROOT, "site.css"), "w", encoding="utf-8") as f:
+        f.write(CSS + "\n")
     idx = json.load(open(os.path.join(DATA, "index.json"), encoding="utf-8"))
     changes = json.load(open(os.path.join(DATA, "changes.json"), encoding="utf-8"))["changes"]
     topics = [t for t in json.load(open(os.path.join(DATA, "topics.json"), encoding="utf-8"))["topics"]
@@ -149,7 +177,7 @@ def main():
                              f"{law['title']}の全条文を章ごとに掲載。改正された条には印を付けています。",
                              body, [("条文", "laws/index.html"), (law["title"], "")]))
             items.append(f'<li><a href="{lid}/index.html">{e(law["title"])}</a> <span class="cap">{len(live)}条</span></li>')
-        tree.append(f'<h2>{e(s["name"])}</h2><ul class="arts">{"".join(items)}</ul>')
+        tree.append(f'<h2>{e(s["name"])}</h2><ul class="arts cols">{"".join(items)}</ul>')
     page("laws/index.html", f"社労士試験の法令 条文一覧｜{APP_NAME}",
          "社会保険労務士試験の範囲の法律を科目ごとに掲載。e-Govの法令データをもとに毎週更新。",
          "<h1>条文一覧</h1>" + "".join(tree), [("条文", "")])
